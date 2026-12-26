@@ -2,7 +2,7 @@
  * AgroMarket Core Application Utilities (app.js)
  */
 
-const API_BASE = "https://ifmap-backend.onrender.com/api";
+const API_BASE = "https://ifmap-backend.onrender.com";
 // Authentication state management
 const Auth = {
   getUser: () => {
