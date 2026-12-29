@@ -7,7 +7,7 @@ import com.agromarket.dto.RegisterRequest;
 import com.agromarket.model.User;
 import com.agromarket.repository.UserRepository;
 import org.springframework.stereotype.Service;
-
+import java.util.Objects;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -94,8 +94,11 @@ public class AuthService {
     }
 
     public Optional<User> getUserById(Long id) {
-        return userRepository.findById(id);
+        return userRepository.findById(
+            Objects.requireNonNull(id, "ID must not be null")
+        );
     }
+    
 
     public List<User> getUsersByRole(String role) {
         return userRepository.findByRole(role.toUpperCase());
