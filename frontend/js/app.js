@@ -2,7 +2,7 @@
  * AgroMarket Core Application Utilities (app.js)
  */
 
-const API_BASE = "https://mini-project-s7.onrender.com";
+const API_BASE = "https://mini-project-s7.onrender.com/api";
 // Authentication state management
 const Auth = {
   getUser: () => {
